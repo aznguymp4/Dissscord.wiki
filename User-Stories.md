@@ -7,6 +7,8 @@ This page describes the experience a user will go through when exploring the web
 - To register an account, I will have to fill out the on-screen registration form with valid data.
   - Required Fields:
     - e-mail
+    - e-mail
+    - e-mail
 - e-mail
   - Optional Fields:
     - asdfasdf
