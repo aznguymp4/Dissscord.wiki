@@ -7,11 +7,10 @@ This page describes the experience a user will go through when exploring the web
 - To register an account, I will have to fill out the on-screen registration form with valid data.
   - Required Fields:
     - e-mail
-    - e-mail
-    - e-mail
-- e-mail
+    - username
+    - password
   - Optional Fields:
-    - asdfasdf
+    - none
 
 ## Authorized
 - As an authorized user, I will be on the most recent server/channel I was in (if saved) when logging in.
