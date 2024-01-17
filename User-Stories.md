@@ -47,5 +47,5 @@ This page describes the experience a user will go through when exploring the web
 - Reactions
     - Users may react to a message with an emoji.
     - Users may remove their reaction.
-        - If the user was the only person who reacted, the emoji will be removed entirely
-        - If other users had reacted and the user removes it, it will simply decrement the count
+        - If the user was the only person who reacted, the emoji will be removed entirely.
+        - If other users had reacted and the user removes it, it will simply decrement the count.
