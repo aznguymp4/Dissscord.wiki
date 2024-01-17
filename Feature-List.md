@@ -4,25 +4,25 @@
 - Users can only authenticate if they've registered with valid data
 - Users should be able to set their avatar once authenticated
 
-## Servers
+## Servers(Full)
 - Users should be able to view all publicly created servers.
 - Users should be able to create new servers.
 - Users should be able to update servers they created.
 - Users should be able to delete servers they created.
 
-## Channels
+## Channels(Full)
 - Users should be able to view all public channels in a server.
 - Users should be able to create new channels in a server they own.
 - Users should be able to update channels they created.
 - Users should be able to delete channels they created.
 
-## Messages
+## Messages(CRD/ U?)
 - Users should be able to view all messages in a channel.
 - Users should be able to create new messages.
 - Users should be able to update messages they sent.
 - Users should be able to delete messages they sent.
 
-## Reactions
+## Reactions(CRD)
 - Users should be able to view all reactions on a message.
 - Users should be able to add reactions to a message.
 - Users should be able to remove their reaction(s) from a message.
