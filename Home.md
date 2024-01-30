@@ -1,5 +1,3 @@
+# Dissscord Database Schema
 
-Welcome to the Dissscord wiki!
-
-![Dissscord](https://github.com/aznguymp4/Dissscord/assets/142128377/7fc90838-17a2-46e2-9b2c-bf52aed5e383)
-
+![Dissscord](https://github.com/aznguymp4/Dissscord/assets/48527495/92160896-65d5-4bd3-80f4-3ff5c968a976)
